@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.engineerabdullahbinzafar/principia-robotica",
+  "title": "Principia Robotica \u2014 Real-Time CBF-QP Safety Filter & MCP Gateway",
+  "description": "Dual C++17 & Python Control Barrier Function (CBF-QP) safety filter executing in 31.5 us (>20,000 Hz) with MCP integration for mathematically safe AI-controlled robotics.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/EngineerAbdullahBinZafar/principia-robotica",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/EngineerAbdullahBinZafar/principia-robotica"
+}
